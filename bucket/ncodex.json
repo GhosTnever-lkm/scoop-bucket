@@ -1,16 +1,16 @@
 {
-  "version": "2.1.0",
-  "description": "Universal MCP bridge connecting any AI client to your PC — 12-language UI, Swarm v3 Command Center, Sculta 3D/CAD v2, native Rust desktop shell & Skydive Overlay.",
+  "version": "2.2.0",
+  "description": "Universal MCP bridge connecting any AI client to your PC — Antigravity/Codex/Claude UI presets, Ctrl+K palette, Sculta 3D Studio, Swarm v3 & 12 languages.",
   "homepage": "https://github.com/GhosTnever-lkm/ncodex",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.1.0/Ncodex-Setup-2.1.0-x64.exe",
-      "hash": "221a4785fe22c0f1937e4131fb031f902e4b73cc682c8e41d4af82137d04ec95"
+      "url": "https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.2.0/Ncodex-Setup-2.2.0-x64.exe",
+      "hash": "2f48eae591f31a8c048af6712ed8667874e1c206d28ee8172ce4dfb375e2804c"
     }
   },
   "installer": {
-    "file": "Ncodex-Setup-2.1.0-x64.exe",
+    "file": "Ncodex-Setup-2.2.0-x64.exe",
     "args": [
       "/VERYSILENT",
       "/SUPPRESSMSGBOXES",
